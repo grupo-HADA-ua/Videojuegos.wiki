@@ -6,3 +6,5 @@ Integrantes del grupo:
 * Joaquin Aguirre Torres
 * Javi Rivilla
 * Manuel Luis Pascual Luna
+
+Todos los integrantes pertenecen al grupo 8 de practicas (lunes de 17:00 a 19:00).
