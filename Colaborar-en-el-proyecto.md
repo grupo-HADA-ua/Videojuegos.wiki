@@ -17,3 +17,8 @@ Y finalmente hay que subir los cambios al repositorio remoto, por ejemplo, si qu
 los cambios al repositorio origin rama master:
 	
 	git push -u origin master
+
+Actualizar el repositorio local con los cambios del remoto:
+
+       git pull
+
