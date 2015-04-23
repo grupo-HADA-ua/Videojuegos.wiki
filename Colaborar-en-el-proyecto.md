@@ -1,4 +1,3 @@
-# Colaborar en el proyecto
 
 Cómo bajarse el proyecto:
 	
