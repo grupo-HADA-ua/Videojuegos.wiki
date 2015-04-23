@@ -20,5 +20,5 @@ los cambios al repositorio origin rama master:
 
 Actualizar el repositorio local con los cambios del remoto:
 
-       git pull
+    git pull
 
