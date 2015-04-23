@@ -9,7 +9,7 @@ Integrantes del grupo:
 
 Todos los integrantes pertenecen al grupo 8 de practicas (lunes de 17:00 a 19:00).
 
-## Breve descripción de en que consiste el proyecto a desarrollar:
+### Breve descripción:
 
 El proyecto web a realizar por el grupo consiste en una tienda de videojuegos. En
 dicha tienda no solo se venderán videojuegos si no que habrá otro tipo de productos
