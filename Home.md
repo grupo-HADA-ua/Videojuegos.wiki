@@ -1,1 +1,1 @@
-Welcome to the Videojuegos wiki!
+Este repositorio contiene la parte web de la práctica correspondiente a la asginatura de [Herramientas avanzadas para el desarrollo sofware](http://cv1.cpd.ua.es/ConsPlanesEstudio/cvFichaAsiEEES.asp?wcodasi=34019&wLengua=es&scaca=2014-15) de la  [Universidad de Alicante](ua.es).
